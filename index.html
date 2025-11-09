@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>জুলাই জাতীয় সনদ ২০২৫: সংস্কারের ঐকমত্য</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans Bengali', sans-serif;
+            background-color: #f8fafc;
+        }
+        .chart-container-horizontal {
+            position: relative;
+            width: 100%;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 400px;
+            max-height: 450px;
+        }
+        .chart-container-donut {
+            position: relative;
+            width: 100%;
+            max-width: 300px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 350px;
+        }
+        @media (max-width: 768px) {
+            .chart-container-horizontal {
+                height: 350px;
+            }
+            .chart-container-donut {
+                height: 280px;
+            }
+        }
+        .card {
+            background-color: #ffffff;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .stat-card {
+            background-color: #00A9E0;
+            color: white;
+            padding: 2rem;
+            border-radius: 0.5rem;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            line-height: 1;
+        }
+        .stat-label {
+            font-size: 1.125rem;
+            font-weight: 500;
+            margin-top: 0.5rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <div class="max-w-7xl mx-auto p-4 sm:p-8">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">জুলাই জাতীয় সনদ ২০২৫</h1>
+            <p class="text-xl md:text-2xl font-medium text-[#00A9E0]">সংস্কারের পথে জাতীয় ঐকমত্যের চিত্র</p>
+        </header>
+
+        <main>
+            <section class="card">
+                <h2 class="text-2xl font-bold text-gray-900 mb-4">প্রেক্ষাপট: সনদ কেন গুরুত্বপূর্ণ?</h2>
+                <p class="text-base text-gray-700 leading-relaxed">
+                    জুলাই জাতীয় সনদ ২০২৫ হলো ২০২৪ সালের জুলাই-আগস্ট গণঅভ্যুত্থানের পর রাষ্ট্র পুনর্গঠনের লক্ষ্যে গঠিত একটি ঐতিহাসিক দলিল। অধ্যাপক ড. মুহাম্মদ ইউনূসের নেতৃত্বে গঠিত 'জাতীয় ঐকমত্য কমিশন'-এর উদ্যোগে, মোট ৩৩টি রাজনৈতিক দল ও জোটের সম্মিলিত আলোচনার মাধ্যমে এই সনদে রাষ্ট্রের সংবিধান, নির্বাচন, বিচার বিভাগ, প্রশাসন ও দুর্নীতি দমন ব্যবস্থা সংস্কারের বিষয়ে ঐকমত্যে পৌঁছানোর চেষ্টা করা হয়েছে। এই ইনফোগ্রাফিকটি সেই ঐকমত্যের গভীরতা এবং মতপার্থক্যের বিষয়গুলো দৃশ্যমান করছে।
+                </p>
+            </section>
+
+            <section class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+                <div class="stat-card bg-[#00A9E0]">
+                    <div class="stat-number">৩৩</div>
+                    <div class="stat-label">অংশগ্রহণকারী রাজনৈতিক দল ও জোট</div>
+                </div>
+                <div class="stat-card bg-[#00BFA5]">
+                    <div class="stat-number">৮৪</div>
+                    <div class="stat-label">সর্বমোট আলোচিত সংস্কার প্রস্তাব</div>
+                </div>
+            </section>
+            
+            <section class="card">
+                <h2 class="text-2xl font-bold text-gray-900 mb-6 text-center">সনদ প্রণয়নের প্রক্রিয়া</h2>
+                <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-4 text-center">
+                    <div class="p-4 bg-gray-100 rounded-lg shadow-inner w-full md:w-auto">
+                        <span class="text-2xl font-bold text-[#00A9E0]">৬টি</span>
+                        <p class="text-sm text-gray-700">সংস্কার কমিশন গঠন</p>
+                    </div>
+                    <span class="text-2xl font-bold text-gray-400 hidden md:block">→</span>
+                    <span class="text-2xl font-bold text-gray-400 md:hidden">↓</span>
+                    <div class="p-4 bg-gray-100 rounded-lg shadow-inner w-full md:w-auto">
+                        <p class="text-sm text-gray-700">কমিশনের সুপারিশ দাখিল</p>
+                    </div>
+                    <span class="text-2xl font-bold text-gray-400 hidden md:block">→</span>
+                    <span class="text-2xl font-bold text-gray-400 md:hidden">↓</span>
+                    <div class="p-4 bg-gray-100 rounded-lg shadow-inner w-full md:w-auto">
+                        <span class="text-2xl font-bold text-[#00A9E0]">জাতীয় ঐকমত্য</span>
+                        <p class="text-sm text-gray-700">কমিশন গঠন</p>
+                    </div>
+                    <span class="text-2xl font-bold text-gray-400 hidden md:block">→</span>
+                    <span class="text-2xl font-bold text-gray-400 md:hidden">↓</span>
+                    <div class="p-4 bg-gray-100 rounded-lg shadow-inner w-full md:w-auto">
+                        <span class="text-2xl font-bold text-[#00A9E0]">৩৩টি</span>
+                        <p class="text-sm text-gray-700">দলের সাথে আলোচনা</p>
+                    </div>
+                    <span class="text-2xl font-bold text-gray-400 hidden md:block">→</span>
+                    <span class="text-2xl font-bold text-gray-400 md:hidden">↓</span>
+                    <div class="p-4 bg-green-100 border border-green-300 rounded-lg shadow-inner w-full md:w-auto">
+                        <span class="text-2xl font-bold text-green-700">জুলাই সনদ</span>
+                        <p class="text-sm text-gray-700">প্রণয়ন</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="text-2xl font-bold text-gray-900 mb-4">মূল সাংবিধানিক সংস্কার: ঐকমত্যের চিত্র</h2>
+                <p class="text-base text-gray-700 mb-6">
+                    সংবিধান সংস্কারের মৌলিক বিষয়গুলোতে দলগুলোর মধ্যে উচ্চ মাত্রার ঐকমত্য দেখা গেছে, তবে কিছু গুরুত্বপূর্ণ বিষয়ে ভিন্নমতও বিদ্যমান। নিচের চার্টটি ৩৩টি দল ও জোটের মধ্যে মূল ৪টি সাংবিধানিক প্রস্তাবের গ্রহণযোগ্যতা তুলে ধরে।
+                </p>
+                <div class="chart-container-horizontal">
+                    <canvas id="constitutionalReformsChart"></canvas>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="text-2xl font-bold text-gray-900 mb-4">প্রাতিষ্ঠানিক সংস্কার: বিচার বিভাগ</h2>
+                <p class="text-base text-gray-700 mb-6">
+                    বিচার বিভাগের স্বাধীনতা ও কার্যকারিতা নিশ্চিত করতে গুরুত্বপূর্ণ সংস্কার প্রস্তাবেও ব্যাপক সমর্থন মিলেছে। বিচারক নিয়োগ কমিশন গঠন, সুপ্রীম জুডিসিয়াল কাউন্সিল শক্তিশালীকরণ এবং একটি স্থায়ী অ্যাটর্নি সার্ভিস গঠনের প্রস্তাবে দলগুলোর মতামত নিচে দেখানো হলো।
+                </p>
+                <div class="chart-container-horizontal">
+                    <canvas id="institutionalReformsChart"></canvas>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="text-2xl font-bold text-gray-900 mb-6 text-center">দুর্নীতি দমন সংস্কার: জনমতের প্রতিফলন</h2>
+                <p class="text-base text-gray-700 mb-8 text-center max-w-3xl mx-auto">
+                    দুর্নীতি দমনে প্রস্তাবিত পদক্ষেপগুলোর প্রতি রাজনৈতিক দলগুলোর দৃষ্টিভঙ্গি এখানে তুলে ধরা হলো। বিশেষত, দুর্নীতি দমন কমিশনকে (দুদক) সাংবিধানিক প্রতিষ্ঠানে রূপান্তরের প্রস্তাবে উল্লেখযোগ্য ভিন্নমত দেখা যায়, যা একটি গুরুত্বপূর্ণ আলোচনার বিষয়।
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+                    <div class="text-center">
+                        <h3 class="text-lg font-bold text-gray-800 mb-2">দুদককে সাংবিধানিক মর্যাদা (দফা ৪২)</h3>
+                        <div class="chart-container-donut mx-auto">
+                            <canvas id="accChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <h3 class="text-lg font-bold text-gray-800 mb-2">অপ্রদর্শিত আয় বৈধতা বন্ধ (দফা ৭০)</h3>
+                        <div class="chart-container-donut mx-auto">
+                            <canvas id="blackMoneyChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <h3 class="text-lg font-bold text-gray-800 mb-2">জনপ্রতিনিধির সম্পদ প্রকাশ (দফা ৭৪)</h3>
+                        <div class="chart-container-donut mx-auto">
+                            <canvas id="assetsChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="text-center mt-12 py-6 border-t border-gray-200">
+            <p class="text-sm text-gray-600">
+                এই ইনফোগ্রাফিকটি "জুলাই জাতীয় সনদ ২০২৫" দলিলের প্রকাশিত তথ্যের উপর ভিত্তি করে তৈরি। এটি একটি ভিজ্যুয়াল সারাংশ মাত্র।
+            </p>
+        </footer>
+
+    </div>
+
+    <script>
+        window.onload = function() {
+            const colors = {
+                agree: '#00A9E0',
+                disagree: '#F57C00',
+                noComment: '#BDBDBD'
+            };
+
+            const totalEntities = 33;
+
+            function wrapLabels(label) {
+                if (typeof label === 'string' && label.length > 16) {
+                    const words = label.split(' ');
+                    let lines = [];
+                    let currentLine = '';
+                    for (const word of words) {
+                        if ((currentLine + ' ' + word).trim().length > 16 && currentLine.length > 0) {
+                            lines.push(currentLine);
+                            currentLine = word;
+                        } else {
+                            currentLine = (currentLine + ' ' + word).trim();
+                        }
+                    }
+                    if (currentLine.length > 0) lines.push(currentLine);
+                    return lines;
+                }
+                return label;
+            }
+
+            const tooltipConfig = {
+                plugins: {
+                    tooltip: {
+                        callbacks: {
+                            title: function(tooltipItems) {
+                                const item = tooltipItems[0];
+                                let label = item.chart.data.labels[item.dataIndex];
+                                if (Array.isArray(label)) {
+                                  return label.join(' ');
+                                } else {
+                                  return label;
+                                }
+                            }
+                        }
+                    }
+                }
+            };
+
+            const commonBarOptions = {
+                ...tooltipConfig,
+                responsive: true,
+                maintainAspectRatio: false,
+                indexAxis: 'y',
+                scales: {
+                    x: {
+                        stacked: true,
+                        max: totalEntities,
+                        title: {
+                            display: true,
+                            text: 'রাজনৈতিক দল ও জোটের সংখ্যা (মোট ৩৩)'
+                        }
+                    },
+                    y: {
+                        stacked: true
+                    }
+                },
+                plugins: {
+                    legend: {
+                        position: 'bottom'
+                    }
+                }
+            };
+            
+            const commonDoughnutOptions = {
+                ...tooltipConfig,
+                responsive: true,
+                maintainAspectRatio: false,
+                cutout: '60%',
+                plugins: {
+                    legend: {
+                        position: 'bottom'
+                    }
+                }
+            };
+
+            const constitutionalData = {
+                agree: [29, 30, 25],
+                disagree: [3, 0, 5],
+                labels: [
+                    'নাগরিকদের পরিচয়: "বাংলাদেশি" (দফা ২)',
+                    'প্রধানমন্ত্রীর সর্বোচ্চ মেয়াদ ১০ বছর (দফা ১৪)',
+                    'দ্বি-কক্ষ বিশিষ্ট আইনসভা (দফা ১৭)'
+                ]
+            };
+            constitutionalData.noComment = constitutionalData.agree.map((a, i) => totalEntities - a - constitutionalData.disagree[i]);
+
+            const ctxConst = document.getElementById('constitutionalReformsChart').getContext('2d');
+            new Chart(ctxConst, {
+                type: 'bar',
+                data: {
+                    labels: constitutionalData.labels.map(wrapLabels),
+                    datasets: [
+                        { label: 'একমত', data: constitutionalData.agree, backgroundColor: colors.agree },
+                        { label: 'একমত নয়', data: constitutionalData.disagree, backgroundColor: colors.disagree },
+                        { label: 'মতামত দেয়নি', data: constitutionalData.noComment, backgroundColor: colors.noComment }
+                    ]
+                },
+                options: commonBarOptions
+            });
+
+            const institutionalData = {
+                agree: [29, 29, 30],
+                disagree: [1, 2, 1],
+                labels: [
+                    'বিচারক নিয়োগ কমিশন গঠন (দফা ৩১)',
+                    'সুপ্রীম জুডিসিয়াল কাউন্সিল শক্তিশালীকরণ (দফা ৩৫)',
+                    'স্থায়ী অ্যাটর্নি সার্ভিস গঠন (দফা ৩৭)'
+                ]
+            };
+            institutionalData.noComment = institutionalData.agree.map((a, i) => totalEntities - a - institutionalData.disagree[i]);
+
+            const ctxInst = document.getElementById('institutionalReformsChart').getContext('2d');
+            new Chart(ctxInst, {
+                type: 'bar',
+                data: {
+                    labels: institutionalData.labels.map(wrapLabels),
+                    datasets: [
+                        { label: 'একমত', data: institutionalData.agree, backgroundColor: colors.agree },
+                        { label: 'একমত নয়', data: institutionalData.disagree, backgroundColor: colors.disagree },
+                        { label: 'মতামত দেয়নি', data: institutionalData.noComment, backgroundColor: colors.noComment }
+                    ]
+                },
+                options: commonBarOptions
+            });
+
+            const donutLabels = ['একমত', 'একমত নয়', 'মতামত দেয়নি'];
+            const donutColors = [colors.agree, colors.disagree, colors.noComment];
+
+            const accData = [23, 7, (totalEntities - 23 - 7)];
+            const ctxAcc = document.getElementById('accChart').getContext('2d');
+            new Chart(ctxAcc, {
+                type: 'doughnut',
+                data: {
+                    labels: donutLabels,
+                    datasets: [{ data: accData, backgroundColor: donutColors }]
+                },
+                options: commonDoughnutOptions
+            });
+
+            const blackMoneyData = [31, 1, (totalEntities - 31 - 1)];
+            const ctxBlackMoney = document.getElementById('blackMoneyChart').getContext('2d');
+            new Chart(ctxBlackMoney, {
+                type: 'doughnut',
+                data: {
+                    labels: donutLabels,
+                    datasets: [{ data: blackMoneyData, backgroundColor: donutColors }]
+                },
+                options: commonDoughnutOptions
+            });
+
+            const assetsData = [32, 0, (totalEntities - 32 - 0)];
+            const ctxAssets = document.getElementById('assetsChart').getContext('2d');
+            new Chart(ctxAssets, {
+                type: 'doughnut',
+                data: {
+                    labels: donutLabels,
+                    datasets: [{ data: assetsData, backgroundColor: donutColors }]
+                },
+                options: commonDoughnutOptions
+            });
+        };
+    </script>
+</body>
+</html>
